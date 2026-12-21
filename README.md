@@ -14,7 +14,7 @@ I study at **Masters’ Union** and **IIT Guwahati**. I build forecasting models
 
 ### [RushCast](https://github.com/Abhishek-DSAI/rushcast-mumbai-airport)
 
-I paired a passenger forecast with a queue simulator for Mumbai airport. In one peak-day simulation, two extra gates cut the longest wait from **15 to 6 minutes**.
+How many gates should Mumbai airport open during the morning rush? In my [peak-day simulation](https://github.com/Abhishek-DSAI/rushcast-mumbai-airport#try-a-morning-rush), two extra gates cut the longest wait from **15 to 6 minutes**.
 
 `Python` `JavaScript` `Forecasting`
 
@@ -25,7 +25,7 @@ I paired a passenger forecast with a queue simulator for Mumbai airport. In one 
 
 ### [Screenshot OS](https://github.com/Abhishek-DSAI/screenshot-os)
 
-An offline browser app that reads **English and Hindi** text in screenshots. It turns event posters into calendar reminders and receipts into expense records.
+Turn an event poster into a calendar reminder or a receipt into an expense. My [one-minute walkthrough](https://github.com/Abhishek-DSAI/screenshot-os#try-a-one-minute-walkthrough) shows how the app reads **English and Hindi** offline.
 
 `JavaScript` `OCR` `IndexedDB`
 
@@ -57,11 +57,11 @@ A **floating Windows panel** for notes, a timer and system stats. Global keyboar
 </tr>
 </table>
 
-## What I’m learning and using
+## What I’m learning
 
-I’m working through the probability, statistics and linear algebra behind machine learning. I’m also exploring how AI agents choose which tool to call for a given question.
+I’m studying the math behind machine learning and exploring how AI agents choose tools. In CreditSage, for example, I built a router that decides whether a question needs an eligibility check, a loan comparison or a repayment calculation.
 
-| Area | Tools |
+| Area | Tools I use |
 | --- | --- |
 | Data analysis and modeling | Python, SQL, R, pandas, NumPy, scikit-learn |
 | Apps and visualization | JavaScript, Streamlit, PyQt6, Tableau, D3.js |
