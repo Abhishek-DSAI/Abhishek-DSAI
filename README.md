@@ -141,25 +141,25 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🛒 Market Co-Pilot
+### ✈️ [RushCast](https://github.com/Abhishek-DSAI/rushcast-mumbai-airport)
 
-An AI-powered shopping assistant exploring product comparison, price analysis and conversational AI.
+Forecast passenger traffic at Mumbai airport and simulate entry queues. In one peak-day scenario, two extra gates cut the longest wait from 15 to 6 minutes.
 
 **Focus**
 
-`AI Agents` · `LLMs` · `Data` · `Conversational AI`
+`Python` · `JavaScript` · `Forecasting`
 
 </td>
 
 <td width="50%" valign="top">
 
-### 💳 CreditSage
+### 📸 [Screenshot OS](https://github.com/Abhishek-DSAI/screenshot-os)
 
-An AI-based credit and loan advisory project exploring conversational AI and intelligent decision support.
+Read English and Hindi text from screenshots offline. Turn a receipt into an expense or an event poster into a calendar reminder.
 
 **Focus**
 
-`Python` · `AI Agents` · `LLMs` · `Streamlit`
+`JavaScript` · `OCR` · `IndexedDB`
 
 </td>
 </tr>
@@ -167,17 +167,25 @@ An AI-based credit and loan advisory project exploring conversational AI and int
 <tr>
 <td width="50%" valign="top">
 
-### 📊 Data Science Projects
+### 💳 [CreditSage](https://github.com/Abhishek-DSAI/creditsage-agent-Abhishek)
 
-Hands-on work involving exploratory data analysis, statistics, visualization and machine learning.
+Explore loan options in a chat. Check a sample applicant’s eligibility and see how changing the loan term affects the monthly payment.
+
+**Focus**
+
+`Python` · `Streamlit` · `AI agents`
 
 </td>
 
 <td width="50%" valign="top">
 
-### 🤖 AI Experiments
+### 🖥️ [Helper Hand](https://github.com/Abhishek-DSAI/Helper-Hand)
 
-Exploring LLM applications, agent workflows and practical ways to use AI for real-world problems.
+Keep notes, a timer and system stats in a floating Windows panel. Use keyboard shortcuts to control it without switching windows.
+
+**Focus**
+
+`Python` · `PyQt6` · `Windows`
 
 </td>
 </tr>
